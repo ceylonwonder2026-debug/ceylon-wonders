@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ceylon Wonder Tours | Habarana - Discover Sri Lanka, Experience the Wonder</title>
+<meta name="description" content="Ceylon Wonder Tours - Based in Habarana. Only Sri Lanka - Sigiriya, Ella, Kandy, Mirissa, Yala, Minneriya.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--green:#0B3D2E;--gold:#E8B44A;--gold2:#F5C86A;--blue:#0E7AA8;--light:#F7F5F0;--dark:#1A1A1A;--grey:#666}
+body{font-family:'Inter',sans-serif;color:var(--dark);background:#fff;line-height:1.6}
+h1,h2,h3{font-family:'Playfair Display',serif}
+a{text-decoration:none}
+.container{max-width:1180px;margin:auto;padding:0 20px}
+.topbar{background:var(--green);color:#fff;font-size:13px;padding:8px 0;text-align:center}
+nav{background:rgba(255,255,255,.98);position:sticky;top:0;z-index:100;box-shadow:0 2px 20px rgba(0,0,0,.08)}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;max-width:1180px;margin:auto}
+.logo{font-family:'Playfair Display',serif;font-size:22px;font-weight:800;color:var(--green);line-height:1}.logo span{color:var(--gold);display:block;font-family:'Inter',sans-serif;font-size:10px;letter-spacing:2.5px;font-weight:700}
+.nav-links{display:flex;gap:26px;list-style:none;font-size:14px;font-weight:600}.nav-links a{color:#222}
+.btn-gold{background:var(--gold);color:#111;padding:13px 26px;border-radius:100px;font-weight:700;font-size:14px;display:inline-block;box-shadow:0 10px 25px rgba(232,180,74,.45)}
+.btn-outline{border:2px solid #fff;color:#fff;padding:12px 26px;border-radius:100px;font-weight:700;font-size:14px;display:inline-block}
+.btn-green{background:var(--green);color:#fff;padding:14px 28px;border-radius:100px;font-weight:700;font-size:14px;display:inline-block}
+.hero{height:95vh;min-height:650px;background:linear-gradient(rgba(0,0,0,.30),rgba(0,0,0,.60)),url('https://images.ctfassets.net/rc3dlxapnu6k/12bg9Xx0ChZSl30lABvEE7/6e5154667d254442e78947e858631966/iStock-1055964410.jpg');background-size:cover;background-position:center;display:flex;align-items:center;text-align:center;color:#fff}
+.hero-content{max-width:920px;margin:auto;padding:0 20px}
+.hero-badge{background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.5);backdrop-filter:blur(10px);padding:9px 20px;border-radius:100px;font-size:12px;letter-spacing:2px;font-weight:700;display:inline-block}
+.hero h1{font-size:68px;line-height:1.02;margin:22px 0 16px;text-shadow:0 6px 30px rgba(0,0,0,.5)}.hero h1 em{color:var(--gold2);font-style:italic}
+.hero p{font-size:19px;opacity:.95;max-width:720px;margin:0 auto 32px}
+.hero-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.hero-stats{display:flex;gap:45px;justify-content:center;margin-top:48px;flex-wrap:wrap}.hero-stats b{font-size:28px;display:block}.hero-stats span{font-size:12px;opacity:.9;letter-spacing:1px}
+.section{padding:85px 0}.section-light{background:var(--light)}
+.eyebrow{color:var(--blue);font-weight:800;letter-spacing:3px;font-size:12px;text-transform:uppercase;text-align:center}
+.section h2{font-size:42px;text-align:center;margin:12px 0;color:var(--green)}
+.section-sub{text-align:center;color:var(--grey);max-width:720px;margin:0 auto 48px;font-size:16px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.about-collage{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.about-collage img{width:100%;object-fit:cover;border-radius:20px;box-shadow:0 15px 35px rgba(0,0,0,.16)}
+.about-collage img:first-child{grid-column:span 2;height:300px}
+.about-collage img:nth-child(2),.about-collage img:nth-child(3){height:190px}
+.about-collage img:nth-child(4){grid-column:span 2;height:170px}
+.about-text h2{text-align:left}.about-text p{color:var(--grey);margin-bottom:14px}
+.check-list{list-style:none;margin:20px 0;display:grid;grid-template-columns:1fr 1fr;gap:12px}.check-list li{font-weight:600;font-size:14px;background:#fff;padding:12px 14px;border-radius:12px;box-shadow:0 3px 12px rgba(0,0,0,.05)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 10px 35px rgba(0,0,0,.08);transition:.35s}.card:hover{transform:translateY(-8px);box-shadow:0 20px 45px rgba(0,0,0,.15)}
+.card img{width:100%;height:250px;object-fit:cover}.card:hover img{transform:scale(1.05);transition:.5s}
+.card-body{padding:22px}.card-body h3{font-size:20px;margin-bottom:6px}.card-body p{color:var(--grey);font-size:13.5px}.tag{display:inline-block;background:#FFF3D6;color:#7A5A00;font-size:11px;font-weight:800;padding:6px 11px;border-radius:100px;margin-bottom:10px}
+.card-footer{display:flex;justify-content:space-between;align-items:center;margin-top:14px;padding-top:14px;border-top:1px solid #eee}.duration{font-size:13px;font-weight:600;color:var(--green)}.link{color:var(--green);font-weight:800;font-size:14px}
+.place-card{position:relative;border-radius:20px;overflow:hidden;height:280px;box-shadow:0 10px 30px rgba(0,0,0,.12)}
+.place-card img{width:100%;height:100%;object-fit:cover;transition:.5s}.place-card:hover img{transform:scale(1.08)}
+.place-card .overlay{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(0,0,0,.85));padding:55px 16px 16px;color:#fff}
+.place-card h3{font-size:19px}.place-card p{font-size:12px;opacity:.9}.place-card span{font-size:11px;background:var(--gold);color:#111;padding:4px 9px;border-radius:100px;font-weight:800}
+.why-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}.why-box{background:#fff;padding:28px 18px;border-radius:20px;text-align:center;box-shadow:0 6px 20px rgba(0,0,0,.06)}.why-box span{font-size:34px}.why-box h4{margin:12px 0 6px}.why-box p{font-size:13px;color:var(--grey)}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.gallery img{width:100%;height:250px;object-fit:cover;border-radius:16px;box-shadow:0 8px 20px rgba(0,0,0,.1);transition:.3s}.gallery img:hover{transform:scale(1.04)}
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.review{background:#fff;padding:28px;border-radius:22px;box-shadow:0 8px 25px rgba(0,0,0,.06)}.review .stars{color:var(--gold);letter-spacing:2px}.review p{font-size:14.5px;color:#444;margin:14px 0}
+.booking{background:var(--green);color:#fff;border-radius:28px;padding:45px;display:grid;grid-template-columns:1fr 1.2fr;gap:40px}
+.booking h2{color:#fff;text-align:left;font-size:34px}.booking p{opacity:.85;margin:12px 0 22px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.form-grid input,.form-grid select,.form-grid textarea{width:100%;padding:13px 14px;border-radius:12px;border:1px solid #ddd;font-size:14px}.form-grid textarea{grid-column:span 2;height:80px}.form-grid .full{grid-column:span 2}
+.wa-big{background:#25D366;color:#fff;width:100%;text-align:center;padding:14px;border-radius:100px;font-weight:800;display:block;margin-top:12px}
+footer{background:#071F18;color:#D8D8D8;padding:60px 0 20px}.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:35px}.footer-grid h4{color:#fff;margin-bottom:16px}.footer-grid a{display:block;color:#B9B9B9;font-size:14px;margin-bottom:10px}
+.social{display:flex;gap:10px;margin-top:16px}.social a{width:38px;height:38px;background:rgba(255,255,255,.12);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff}
+.copy{border-top:1px solid rgba(255,255,255,.1);margin-top:40px;padding-top:20px;text-align:center;font-size:12px;color:#888}
+@media(max-width:900px){.grid3,.review-grid,.grid4{grid-template-columns:1fr 1fr}.why-grid{grid-template-columns:1fr 1fr 1fr}.about-grid,.booking{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.hero h1{font-size:40px}.section h2{font-size:30px}.nav-links{display:none}.grid3,.review-grid,.why-grid,.grid4{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.form-grid textarea,.form-grid .full{grid-column:span 1}.booking{padding:28px 20px}}
+</style>
+</head>
+<body>
+<script>
+const CONFIG = { whatsappNumber: "94760332307", email: "ceylonwonder2026@gmail.com", phoneDisplay: "+94 76 033 2307", address: "Habarana, Sri Lanka", instagram: "https://instagram.com/", facebook: "https://facebook.com/", youtube: "https://youtube.com/" };
+</script>
+<div class="topbar">✦ Based in Habarana | Sigiriya & Minneriya Safari Experts | Reply Within a Few Hours ✦</div>
+<nav><div class="nav"><a href="#" class="logo">CEYLON WONDER <span>TOURS • HABARANA</span></a><ul class="nav-links"><li><a href="#about">About</a></li><li><a href="#tours">Tours</a></li><li><a href="#places">Places</a></li><li><a href="#packages">Packages</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#contact">Contact</a></li></ul><a class="btn-gold" id="navWa" href="#" target="_blank">Plan Your Trip →</a></div></nav>
+<header class="hero"><div class="hero-content"><span class="hero-badge">✦ HABARANA • DISCOVER SRI LANKA, EXPERIENCE THE WONDER ✦</span><h1>DISCOVER THE MAGIC<br>OF <em>SRI LANKA</em></h1><p>Explore breathtaking landscapes, ancient heritage, wildlife adventures and unforgettable cultural experiences with Ceylon Wonder Tours - Based in Habarana, Heart of the Cultural Triangle.</p><div class="hero-btns"><a href="#packages" class="btn-gold">EXPLORE OUR TOURS</a><a href="#contact" class="btn-outline">PLAN YOUR TRIP</a></div><div class="hero-stats"><div><b>20+</b><span>BEAUTIFUL PLACES</span></div><div><b>100%</b><span>PRIVATE & PERSONAL</span></div><div><b>24/7</b><span>TRAVEL ASSISTANCE</span></div></div></div></header>
+
+<section class="section" id="about"><div class="container about-grid">
+<div class="about-collage">
+<img src="https://u7.thesrilankaexplorer.com/wp-content/uploads/sigiriya-rock-and-village-experience-from-colombo-negombo-or-kandy-2.jpg" alt="Sigiriya Rock - Sri Lanka Heritage">
+<img src="https://images.ctfassets.net/rc3dlxapnu6k/12bg9Xx0ChZSl30lABvEE7/6e5154667d254442e78947e858631966/iStock-1055964410.jpg" alt="Ella Nine Arch Bridge - Sri Lanka">
+<img src="https://foodfuntravel.com/wp-content/uploads/2016/07/Yala-Safari-6.jpg" alt="Elephant Safari - Sri Lanka">
+<img src="https://www.travelanddestinations.com/wp-content/uploads/2023/01/Mirissa-beach.jpg" alt="Mirissa Beach - Sri Lanka">
+</div>
+<div class="about-text"><span class="eyebrow" style="text-align:left;display:block">ABOUT US • HABARANA</span><h2>Where Ancient Heritage<br>Meets Natural Beauty.</h2><p>Ceylon Wonder Tours is a Sri Lankan travel company based in <b>Habarana</b>, offering personalized travel experiences and unforgettable journeys across Sri Lanka.</p><p>Located in the heart of the Cultural Triangle, we are minutes away from <b>Sigiriya, Dambulla, and Minneriya National Park</b> - perfect for safaris, culture and village experiences. From ancient heritage to golden beaches, we show you the real beauty of Sri Lanka.</p><ul class="check-list"><li>✓ Personalized Tour Packages</li><li>✓ Experienced Local Guides</li><li>✓ Comfortable Transportation</li><li>✓ Authentic Sri Lankan Experiences</li><li>✓ Customized Travel Planning</li><li>✓ Friendly Local Support</li></ul><a href="#contact" class="btn-green">Start Planning →</a></div></div></section>
+
+<!-- BEAUTIFUL PLACES - ONLY SRI LANKA PHOTOS -->
+<section class="section section-light" id="places"><div class="container"><span class="eyebrow">EXPLORE BEAUTIFUL SRI LANKA</span><h2>Beautiful Places & Tourist Attractions</h2><p class="section-sub">From ancient kingdoms to golden beaches - these are the places every visitor must see in Sri Lanka.</p><div class="grid4">
+<div class="place-card"><img src="https://u7.thesrilankaexplorer.com/wp-content/uploads/sigiriya-rock-and-village-experience-from-colombo-negombo-or-kandy-2.jpg"><div class="overlay"><span>HERITAGE</span><h3>Sigiriya Rock</h3><p>Ancient Rock Fortress • Cultural Triangle</p></div></div>
+<div class="place-card"><img src="https://d362tpmsfq0p3l.cloudfront.net/uploads/h1-temple-of-the-sacred-tooth-relic-or-sri-dalada-maligawa-in-kandy-sr-1681528440.jpg"><div class="overlay"><span>HERITAGE</span><h3>Kandy - Temple of Tooth</h3><p>Sacred City • Last Kingdom</p></div></div>
+<div class="place-card"><img src="https://images.ctfassets.net/rc3dlxapnu6k/12bg9Xx0ChZSl30lABvEE7/6e5154667d254442e78947e858631966/iStock-1055964410.jpg"><div class="overlay"><span>HILL COUNTRY</span><h3>Ella - Nine Arch Bridge</h3><p>Train Ride • Tea Hills • Waterfalls</p></div></div>
+<div class="place-card"><img src="https://foodfuntravel.com/wp-content/uploads/2016/07/Yala-Safari-6.jpg"><div class="overlay"><span>SAFARI</span><h3>Minneriya & Yala Safari</h3><p>Elephant Gathering • Leopards</p></div></div>
+<div class="place-card"><img src="https://www.travelanddestinations.com/wp-content/uploads/2023/01/Mirissa-beach.jpg"><div class="overlay"><span>BEACH</span><h3>Mirissa Beach</h3><p>Whale Watching • Surf • Sunset</p></div></div>
+<div class="place-card"><img src="https://www.travelanddestinations.com/wp-content/uploads/2023/01/Mirissa-beach.jpg"><div class="overlay"><span>BEACH</span><h3>Unawatuna & Bentota</h3><p>Golden Sand • Snorkelling • Relax</p></div></div>
+<div class="place-card"><img src="https://www.travelanddestinations.com/wp-content/uploads/2023/01/Mirissa-beach.jpg"><div class="overlay"><span>BEACH</span><h3>Trincomalee</h3><p>East Coast • Clear Blue Sea</p></div></div>
+<div class="place-card"><img src="https://luxtripper.co.uk/blog/wp-content/uploads/2023/03/Tea-plantation-in-up-country-near-Nuwara-Eliya-Sri-Lanka-min-1-edited.jpg"><div class="overlay"><span>HILL COUNTRY</span><h3>Nuwara Eliya - Tea Country</h3><p>Tea Plantations • Cool Climate</p></div></div>
+<div class="place-card"><img src="https://u7.thesrilankaexplorer.com/wp-content/uploads/sigiriya-rock-and-village-experience-from-colombo-negombo-or-kandy-2.jpg"><div class="overlay"><span>HERITAGE</span><h3>Dambulla Cave Temple</h3><p>Ancient Caves • Buddha Statues</p></div></div>
+<div class="place-card"><img src="https://images.ctfassets.net/rc3dlxapnu6k/12bg9Xx0ChZSl30lABvEE7/6e5154667d254442e78947e858631966/iStock-1055964410.jpg"><div class="overlay"><span>ADVENTURE</span><h3>Adam's Peak & Ella</h3><p>Hiking • Sunrise • Hill Country</p></div></div>
+<div class="place-card"><img src="https://foodfuntravel.com/wp-content/uploads/2016/07/Yala-Safari-6.jpg"><div class="overlay"><span>SAFARI</span><h3>Udawalawe & Kaudulla</h3><p>Elephants • Birds • Nature</p></div></div>
+<div class="place-card"><img src="https://luxtripper.co.uk/blog/wp-content/uploads/2023/03/Tea-plantation-in-up-country-near-Nuwara-Eliya-Sri-Lanka-min-1-edited.jpg"><div class="overlay"><span>NATURE</span><h3>Horton Plains & Tea Hills</h3><p>World's End • Misty Mountains</p></div></div>
+</div>
+<p style="text-align:center;margin-top:28px"><a href="#contact" class="btn-green">Visit All These Places With Us →</a></p>
+</div></section>
+
+<section class="section" id="tours"><div class="container"><span class="eyebrow">OUR TOUR CATEGORIES</span><h2>Choose Your Adventure</h2><p class="section-sub">Six ways to fall in love with Sri Lanka. Every tour can be fully customised for you.</p><div class="grid3">
+<div class="card"><img src="https://foodfuntravel.com/wp-content/uploads/2016/07/Yala-Safari-6.jpg" alt="Sri Lanka Elephant Safari"><div class="card-body"><span class="tag">WILDLIFE</span><h3>Wildlife Safari Tours</h3><p>Minneriya, Kaudulla, Yala & Udawalawe - Elephants, Leopards and National Parks with expert trackers.</p></div></div>
+<div class="card"><img src="https://u7.thesrilankaexplorer.com/wp-content/uploads/sigiriya-rock-and-village-experience-from-colombo-negombo-or-kandy-2.jpg" alt="Sigiriya Sri Lanka"><div class="card-body"><span class="tag">HERITAGE</span><h3>Cultural & Heritage Tours</h3><p>Sigiriya, Dambulla, Kandy and Anuradhapura. 2,500 years of ancient history.</p></div></div>
+<div class="card"><img src="https://d362tpmsfq0p3l.cloudfront.net/uploads/h1-temple-of-the-sacred-tooth-relic-or-sri-dalada-maligawa-in-kandy-sr-1681528440.jpg" alt="Kandy Sri Lanka"><div class="card-body"><span class="tag">VILLAGE LIFE</span><h3>Habarana Village Tours</h3><p>Traditional Habarana village life, cooking experiences, bullock cart rides & local families.</p></div></div>
+<div class="card"><img src="https://www.travelanddestinations.com/wp-content/uploads/2023/01/Mirissa-beach.jpg" alt="Mirissa Sri Lanka"><div class="card-body"><span class="tag">BEACH</span><h3>Beach Holidays</h3><p>Mirissa, Unawatuna, Bentota and Trincomalee. Surf, snorkel, whale watching & sunsets.</p></div></div>
+<div class="card"><img src="https://images.ctfassets.net/rc3dlxapnu6k/12bg9Xx0ChZSl30lABvEE7/6e5154667d254442e78947e858631966/iStock-1055964410.jpg" alt="Ella Sri Lanka"><div class="card-body"><span class="tag">HILL COUNTRY</span><h3>Hill Country Tours</h3><p>Ella, Nuwara Eliya and scenic train journeys. Tea plantations & misty mountains.</p></div></div>
+<div class="card"><img src="https://luxtripper.co.uk/blog/wp-content/uploads/2023/03/Tea-plantation-in-up-country-near-Nuwara-Eliya-Sri-Lanka-min-1-edited.jpg" alt="Tea Plantation Sri Lanka"><div class="card-body"><span class="tag">ADVENTURE</span><h3>Adventure Tours</h3><p>Hiking, waterfalls, white-water rafting and outdoor activities for thrill lovers.</p></div></div>
+</div></div></section>
+
+<section class="section section-light" id="packages"><div class="container"><span class="eyebrow">POPULAR PACKAGES</span><h2>Most Loved Tour Packages</h2><p class="section-sub">Sample itineraries from Habarana. All packages can be customised. Contact us for latest prices & availability.</p><div class="grid3">
+<div class="card"><img src="https://u7.thesrilankaexplorer.com/wp-content/uploads/sigiriya-rock-and-village-experience-from-colombo-negombo-or-kandy-2.jpg"><div class="card-body"><span class="tag">BEST FOR FIRST TIME</span><h3>3 Days Cultural Triangle Tour</h3><p>Sigiriya Rock, Dambulla Cave Temple, Kandy Temple of the Tooth & Spice Gardens. From Habarana.</p><div class="card-footer"><span class="duration">🗓️ 3 Days • 2 Nights</span><a class="link" href="#contact">View Details →</a></div></div></div>
+<div class="card"><img src="https://images.ctfassets.net/rc3dlxapnu6k/12bg9Xx0ChZSl30lABvEE7/6e5154667d254442e78947e858631966/iStock-1055964410.jpg"><div class="card-body"><span class="tag">MOST POPULAR</span><h3>5 Days Sri Lanka Highlights</h3><p>Habarana → Kandy → Ella Train → Mirissa. Culture + Hill Country + Beach.</p><div class="card-footer"><span class="duration">🗓️ 5 Days • 4 Nights</span><a class="link" href="#contact">View Details →</a></div></div></div>
+<div class="card"><img src="https://foodfuntravel.com/wp-content/uploads/2016/07/Yala-Safari-6.jpg"><div class="card-body"><span class="tag">WILDLIFE</span><h3>7 Days Island Discovery</h3><p>Complete island loop - Ancient cities, tea country, Yala Safari & South Coast beach.</p><div class="card-footer"><span class="duration">🗓️ 7 Days • 6 Nights</span><a class="link" href="#contact">View Details →</a></div></div></div>
+<div class="card"><img src="https://www.travelanddestinations.com/wp-content/uploads/2023/01/Mirissa-beach.jpg"><div class="card-body"><span class="tag">COMPLETE TOUR</span><h3>10 Days Complete Sri Lanka Tour</h3><p>The full experience. North to South - Culture, Wildlife, Hills, Beach & Villages.</p><div class="card-footer"><span class="duration">🗓️ 10 Days • 9 Nights</span><a class="link" href="#contact">View Details →</a></div></div></div>
+<div class="card"><img src="https://foodfuntravel.com/wp-content/uploads/2016/07/Yala-Safari-6.jpg"><div class="card-body"><span class="tag">SAFARI</span><h3>Minneriya Safari Adventure</h3><p>Minneriya & Kaudulla Elephant Gathering, bird watching & sunset safari from Habarana.</p><div class="card-footer"><span class="duration">🗓️ Flexible Days</span><a class="link" href="#contact">View Details →</a></div></div></div>
+<div class="card"><img src="https://luxtripper.co.uk/blog/wp-content/uploads/2023/03/Tea-plantation-in-up-country-near-Nuwara-Eliya-Sri-Lanka-min-1-edited.jpg"><div class="card-body"><span class="tag">100% CUSTOM</span><h3>Customized Private Tours</h3><p>Tell us your dream. We build a private tour only for you, your family or friends.</p><div class="card-footer"><span class="duration">🗓️ Your Dates</span><a class="link" href="#contact">View Details →</a></div></div></div>
+</div></div></section>
+
+<section class="section"><div class="container"><span class="eyebrow">WHY CHOOSE US?</span><h2>Travel With Locals Who Love Sri Lanka</h2><div class="why-grid"><div class="why-box"><span>🇱🇰</span><h4>Local Expertise</h4><p>Based in Habarana - Real local expertise, hidden gems & local tips.</p></div><div class="why-box"><span>✨</span><h4>Personalized</h4><p>Every trip is designed around you, not a fixed group.</p></div><div class="why-box"><span>🤝</span><h4>Friendly Service</h4><p>Warm, honest & friendly service from start to finish.</p></div><div class="why-box"><span>🔄</span><h4>Flexible Packages</h4><p>Change dates, hotels & activities anytime.</p></div><div class="why-box"><span>🛡️</span><h4>Reliable Assistance</h4><p>We are with you throughout your journey in Sri Lanka.</p></div></div></div></section>
+
+<section class="section section-light" id="gallery"><div class="container"><span class="eyebrow">GALLERY • ONLY SRI LANKA</span><h2>Moments From Paradise</h2><p class="section-sub">Sigiriya, elephants, Ella train, beaches, tea plantations, Kandy temple & Sri Lankan culture - Only Sri Lanka Photos.</p><div class="gallery">
+<img src="https://u7.thesrilankaexplorer.com/wp-content/uploads/sigiriya-rock-and-village-experience-from-colombo-negombo-or-kandy-2.jpg" alt="Sigiriya Sri Lanka">
+<img src="https://foodfuntravel.com/wp-content/uploads/2016/07/Yala-Safari-6.jpg" alt="Elephant Sri Lanka">
+<img src="https://images.ctfassets.net/rc3dlxapnu6k/12bg9Xx0ChZSl30lABvEE7/6e5154667d254442e78947e858631966/iStock-1055964410.jpg" alt="Ella Sri Lanka">
+<img src="https://www.travelanddestinations.com/wp-content/uploads/2023/01/Mirissa-beach.jpg" alt="Mirissa Sri Lanka">
+<img src="https://luxtripper.co.uk/blog/wp-content/uploads/2023/03/Tea-plantation-in-up-country-near-Nuwara-Eliya-Sri-Lanka-min-1-edited.jpg" alt="Tea Plantation Sri Lanka">
+<img src="https://d362tpmsfq0p3l.cloudfront.net/uploads/h1-temple-of-the-sacred-tooth-relic-or-sri-dalada-maligawa-in-kandy-sr-1681528440.jpg" alt="Kandy Sri Lanka">
+<img src="https://foodfuntravel.com/wp-content/uploads/2016/07/Yala-Safari-6.jpg" alt="Safari Sri Lanka">
+<img src="https://images.ctfassets.net/rc3dlxapnu6k/12bg9Xx0ChZSl30lABvEE7/6e5154667d254442e78947e858631966/iStock-1055964410.jpg" alt="Hill Country Sri Lanka">
+<img src="https://u7.thesrilankaexplorer.com/wp-content/uploads/sigiriya-rock-and-village-experience-from-colombo-negombo-or-kandy-2.jpg" alt="Sigiriya Heritage">
+<img src="https://www.travelanddestinations.com/wp-content/uploads/2023/01/Mirissa-beach.jpg" alt="Beach Sri Lanka">
+<img src="https://luxtripper.co.uk/blog/wp-content/uploads/2023/03/Tea-plantation-in-up-country-near-Nuwara-Eliya-Sri-Lanka-min-1-edited.jpg" alt="Nuwara Eliya Sri Lanka">
+<img src="https://d362tpmsfq0p3l.cloudfront.net/uploads/h1-temple-of-the-sacred-tooth-relic-or-sri-dalada-maligawa-in-kandy-sr-1681528440.jpg" alt="Kandy Temple Sri Lanka">
+</div></div></section>
+
+<section class="section" id="reviews"><div class="container"><span class="eyebrow">GUEST STORIES</span><h2>What Our Guests Say</h2><p class="section-sub">[ Editable Placeholder - Add your real guest reviews here after your first tours ]</p><div class="review-grid"><div class="review"><div class="stars">★★★★★</div><p>"Add your first real guest review here."</p><b>Guest Name</b><br><span>Country • Tour Name</span></div><div class="review"><div class="stars">★★★★★</div><p>"Add your second real guest review here."</p><b>Guest Name</b><br><span>Country • Tour Name</span></div><div class="review"><div class="stars">★★★★★</div><p>"Add your third real guest review here."</p><b>Guest Name</b><br><span>Country • Tour Name</span></div></div></div></section>
+<section class="section" id="contact"><div class="container"><div class="booking"><div><span style="letter-spacing:3px;font-size:12px;font-weight:800;color:var(--gold)">BOOKING INQUIRY</span><h2>Plan Your Trip Today</h2><p>Fill the form and we will send you a free custom itinerary & quote on WhatsApp within a few hours.</p><p><b>📞 WhatsApp:</b> <span id="phoneText"></span><br><b>📧 Email:</b> <span id="emailText"></span><br><b>📍 Location:</b> <span id="addressText"></span></p><a class="wa-big" id="waBig" href="#" target="_blank">💬 Chat on WhatsApp Now</a></div><form onsubmit="sendToWhatsApp(event)" style="background:#fff;padding:24px;border-radius:18px;color:#222"><div class="form-grid"><input id="fName" placeholder="Full Name *" required><input id="fEmail" type="email" placeholder="Email Address *" required><input id="fCountry" placeholder="Country *" required><input id="fWa" placeholder="WhatsApp Number *" required><input id="fDate" type="date"><input id="fTrav" type="number" placeholder="Number of Travellers"><select id="fTour"><option>Preferred Tour</option><option>3 Days Cultural Triangle</option><option>5 Days Highlights</option><option>7 Days Island Discovery</option><option>10 Days Complete Tour</option><option>Minneriya Safari</option><option>Customized Private Tour</option></select><select id="fDays"><option>Number of Days</option><option>3 Days</option><option>5 Days</option><option>7 Days</option><option>10 Days</option><option>14+ Days</option><option>Flexible</option></select><textarea id="fMsg" placeholder="Special Requests - Hotels, Food, Kids, Honeymoon, etc..."></textarea><button type="submit" class="btn-green full" style="border:none;cursor:pointer;width:100%">Send Inquiry on WhatsApp →</button></div></form></div></div></section>
+<footer><div class="container footer-grid"><div><div style="font-family:'Playfair Display',serif;font-size:22px;font-weight:800;color:#fff">CEYLON WONDER <span style="color:var(--gold)">TOURS</span></div><p style="font-size:14px;margin-top:10px">Discover Sri Lanka, Experience the Wonder.<br>Based in Habarana, Sri Lanka</p><div class="social"><a id="fbLink" href="#" target="_blank">f</a><a id="igLink" href="#" target="_blank">◎</a><a id="ytLink" href="#" target="_blank">▶</a></div></div><div><h4>Quick Navigation</h4><a href="#about">About Us</a><a href="#tours">Tour Categories</a><a href="#packages">Packages</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></div><div><h4>Tour Categories</h4><a href="#tours">Wildlife Safari</a><a href="#tours">Cultural & Heritage</a><a href="#tours">Habarana Village Tours</a><a href="#tours">Beach Holidays</a><a href="#tours">Hill Country</a></div><div><h4>Contact Information</h4><a href="#" id="footerPhone">📞 Loading...</a><a href="#" id="footerEmail">📧 Loading...</a><a href="#">📍 <span id="footerAddress"></span></a><a href="#contact">Send Booking Inquiry →</a></div></div><div class="container copy">© 2026 CEYLON WONDER TOURS - Habarana, Sri Lanka | All Rights Reserved | Privacy Policy | Terms & Conditions<br>Made with ❤️ in Sri Lanka</div></footer>
+<script>
+document.getElementById('phoneText').innerText = CONFIG.phoneDisplay;
+document.getElementById('emailText').innerText = CONFIG.email;
+document.getElementById('addressText').innerText = CONFIG.address;
+document.getElementById('footerAddress').innerText = CONFIG.address;
+document.getElementById('footerPhone').innerText = "📞 " + CONFIG.phoneDisplay;
+document.getElementById('footerPhone').href = "https://wa.me/" + CONFIG.whatsappNumber;
+document.getElementById('footerEmail').innerText = "📧 " + CONFIG.email;
+document.getElementById('footerEmail').href = "mailto:" + CONFIG.email;
+document.getElementById('igLink').href = CONFIG.instagram;
+document.getElementById('fbLink').href = CONFIG.facebook;
+document.getElementById('ytLink').href = CONFIG.youtube;
+const waBase = "https://wa.me/" + CONFIG.whatsappNumber;
+document.getElementById('navWa').href = waBase + "?text=" + encodeURIComponent("Hi Ceylon Wonder Tours! I want to plan a trip to Sri Lanka.");
+document.getElementById('waBig').href = waBase + "?text=" + encodeURIComponent("Hi! I want to plan my Sri Lanka tour.");
+function sendToWhatsApp(e){ e.preventDefault(); const msg = `Hi Ceylon Wonder Tours! New Booking Inquiry:%0A%0AName: ${document.getElementById('fName').value}%0AEmail: ${document.getElementById('fEmail').value}%0ACountry: ${document.getElementById('fCountry').value}%0AWhatsApp: ${document.getElementById('fWa').value}%0AArrival: ${document.getElementById('fDate').value}%0ATravellers: ${document.getElementById('fTrav').value}%0ATour: ${document.getElementById('fTour').value}%0ADays: ${document.getElementById('fDays').value}%0ARequests: ${document.getElementById('fMsg').value}`; window.open(waBase + "?text=" + msg, "_blank"); }
+</script>
+</body>
+</html>
